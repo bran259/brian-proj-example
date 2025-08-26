@@ -143,3 +143,39 @@ footer {
     display: block;
   }
 }
+/* Footer */
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.footer p {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.footer .socials {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer .socials a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer .socials a:hover {
+  color: #00b4d8; /* accent color */
+}
